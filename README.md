@@ -2,10 +2,10 @@
 
 - 🎓 4th-year undergrad @ [Kanazawa Lab](https://www.akita-pu.ac.jp/gakubu/kyoin/kyoin-sys/123) (Environmental Management), Akita Prefectural University
 - 🦞 Research: tracking invasive crayfish with citizen science × environmental DNA — [Zaridasu](https://zaridasu.com)
-- 💼 Running [Lilac](https://rairakku.com), my web & app development studio
-- 🚀 [100 Days / 100 Apps](https://rairakku.com/100days/) — one small web app a day, built with AI coding agents
+- 💼 Running [Lilac](https://rairakku.com/?utm_source=github&utm_medium=social&utm_campaign=profile), my web & app development studio
+- 🚀 [100 Days / 100 Apps](https://rairakku.com/100days/?utm_source=github&utm_medium=social&utm_campaign=profile) — one small web app a day, built with AI coding agents
 - 🧩 [Merged pull requests](https://github.com/search?q=author%3Aharanishi+is%3Apr+is%3Amerged+-user%3Aharanishi&type=pullrequests) to ArtCraft, Turso, Babylon.js, Leaflet and more
-- 📫 Links: [rairakku.com/lab/links](https://rairakku.com/lab/links/)
+- 📫 Links: [rairakku.com/lab/links](https://rairakku.com/lab/links/?utm_source=github&utm_medium=social&utm_campaign=profile)
 
 ## 🌱 Skills
 
